@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>Suivi de colis</h2>
+
+<form method="post">
+    {% csrf_token %}
+    <input type="text" name="tracking_number" placeholder="Entrez votre numéro de suivi">
+    <button type="submit">Rechercher</button>
+</form>
+
+{% if parcel %}
+    <div>
+        <p>Numéro : {{ parcel.tracking_number }}</p>
+        <p>Départ : {{ parcel.adress_dep }}</p>
+        <p>Arrivée : {{ parcel.adress_arrv }}</p>
+        <p>Poids : {{ parcel.weigh }} kg</p>
+        <p>Statut : {{ parcel.statut }}</p>
+    </div>
+{% else %}
+    <p>Aucun colis trouvé.</p>
+{% endif %}     
+
+{% endblock %}

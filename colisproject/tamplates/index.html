@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block title %}
+  Accueil-ColApp
+{% endblock %}
+{% block content%}
+<h1>Colis App</h1>
+       <p>Bienvenue sur le site de colis </p> 
+       {% if nb_colis == 0 %}
+            <p>Il y'a pas de colis dans l'entrepot</p>
+           
+       {% else %}
+       <p>Il y'a actuelement {{nb_colis}} dans l'entrepot {{nom_entrepot}} </p>
+        <a href="/parcels">Voir les colis de l'entrepot</a>
+        
+        {% endif %}
+    <a href="/register">Ajouter un  colis a l'entrepot</a>
+    <a href="/tracking"> Suivre  un  colis </a>
+{% endblock %}
+
+
+<!-- <html>
+    <heah>
+<title>ColisApp</title>
+    </heah>
+    <body>
+       <h1>Colis App</h1>
+       <p>Bienvenue sur le site de colis </p> 
+       {% if nb_colis == 0 %}
+            <p>Il y'a pas de colis dans l'entrepot</p>
+           
+       {% else %}
+       <p>Il y'a actuelement {{nb_colis}} dans l'entrepot {{nom_entrepot}} </p>
+        <a href="/parcels">Voir les colis de l'entrepot</a>
+        {% endif %}
+
+    </body>
+</html> -->

@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block title %}
+   Listes des Colis-ColApp
+{% endblock %}
+{% block content%}
+   <h1>Colis listes:</h1>
+        <ul>
+            {% for c in colis %}
+                <li>{{ c }}</li>
+               
+            {% endfor%}
+        </ul>
+        <a href="/">
+           Retour a l'accueil  
+{%endblock%}
+<html>
+    <head>
+        <title>Listes des colis </title>
+    </head>
+    <body>
+        <h1>Colis listes:</h1>
+        <ul>
+            {% for c in colis %}
+                <li>{{ c }}</li>
+               
+            {% endfor%}
+        </ul>
+        <a href="/">
+           Retour a l'accueil 
+        </a>
+    </body>
+</html>
